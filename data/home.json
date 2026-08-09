@@ -1,0 +1,226 @@
+{
+  "navbar": {
+    "logo": {
+      "src": "/icons/nexcent-mark.svg",
+      "alt": "Nexcent",
+      "label": "Nexcent",
+      "href": "/"
+    },
+    "links": [
+      { "label": "Home", "href": "#" },
+      { "label": "Service", "href": "#" },
+      { "label": "Feature", "href": "#" },
+      { "label": "Product", "href": "#" },
+      { "label": "Testimonial", "href": "#" },
+      { "label": "FAQ", "href": "#" }
+    ],
+    "actions": {
+      "login": "Login",
+      "signup": "Sign up"
+    }
+  },
+  "hero": {
+    "title": "Lessons and insights",
+    "highlight": "from 8 years",
+    "subtitle": "Where to grow your business as a photographer: site or social media?",
+    "cta": "Register",
+    "image": {
+      "src": "/assets/Illustration.png",
+      "alt": "Person with laptop beside a desktop showing code and analytics",
+      "width": 391,
+      "height": 407
+    },
+    "dots": 3,
+    "activeDot": 0
+  },
+  "clients": {
+    "heading": "Our Clients",
+    "subtitle": "We have been working with some Fortune 500+ clients",
+    "logos": [
+      "/icons/client-1.svg",
+      "/icons/client-2.svg",
+      "/icons/client-3.svg",
+      "/icons/client-4.svg",
+      "/icons/client-5.svg",
+      "/icons/client-6.svg",
+      "/icons/client-7.svg"
+    ]
+  },
+  "community": {
+    "heading": "Manage your entire community in a single system",
+    "subtitle": "Who is Nextcent suitable for?",
+    "cards": [
+      {
+        "icon": "/icons/membership.svg",
+        "title": "Membership Organisations",
+        "description": "Our membership management software provides full automation of membership renewals and payments"
+      },
+      {
+        "icon": "/icons/associations.svg",
+        "title": "National Associations",
+        "description": "Our membership management software provides full automation of membership renewals and payments"
+      },
+      {
+        "icon": "/icons/clubs-groups.svg",
+        "title": "Clubs And Groups",
+        "description": "Our membership management software provides full automation of membership renewals and payments"
+      }
+    ]
+  },
+  "pixelgrade": {
+    "image": {
+      "src": "/assets/Frame 35.png",
+      "alt": "People interacting with a mobile app interface",
+      "width": 442,
+      "height": 433
+    },
+    "heading": "The unseen of spending three years at Pixelgrade",
+    "body": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed sit amet justo ipsum. Sed accumsan quam vitae est varius fringilla. Pellentesque placerat vestibulum lorem sed porta. Nullam mattis tristique iaculis. Nullam pulvinar sit amet risus pretium auctor. Etiam quis massa pulvinar, aliquam quam vitae, tempus sem. Donec elementum pulvinar odio.",
+    "cta": "Learn More"
+  },
+  "stats": {
+    "title": "Helping a local",
+    "highlight": "business reinvent itself",
+    "subtitle": "We reached here with our hard work and dedication",
+    "items": [
+      {
+        "icon": "/icons/members.svg",
+        "value": "2,245,341",
+        "label": "Members"
+      },
+      {
+        "icon": "/icons/clubs.svg",
+        "value": "46,328",
+        "label": "Clubs"
+      },
+      {
+        "icon": "/icons/event-bookings.svg",
+        "value": "828,867",
+        "label": "Event Bookings"
+      },
+      {
+        "icon": "/icons/payments.svg",
+        "value": "1,926,436",
+        "label": "Payments"
+      }
+    ]
+  },
+  "footerDesign": {
+    "image": {
+      "src": "/assets/pana.svg",
+      "alt": "Person signing up on a large smartphone",
+      "width": 442,
+      "height": 433
+    },
+    "heading": "How to design your site footer like we did",
+    "body": "Donec a eros justo. Fusce egestas tristique ultrices. Nam tempor, augue nec tincidunt molestie, massa nunc varius arcu, at scelerisque elit erat a magna. Donec quis erat at libero ultrices mollis. In hac habitasse platea dictumst. Vivamus vehicula leo dui, in tincidunt nisi facilisis eget. In malesuada placerat dolor vitae tellus, auctor eget dui. Nullam dictum aliquet accumsan cursus eget ultricies.",
+    "cta": "Learn More"
+  },
+  "customers": {
+    "image": {
+      "src": "/assets/Tesla.jpg",
+      "alt": "Customer logo"
+    },
+    "quote": "Maecenas dignissim justo eget nulla rutrum molestie. Maecenas lobortis sem dui, vel rutrum risus tincidunt ullamcorper. Proin eu enim metus. Vivamus sed libero ornare, tristique quam in, gravida enim. Nullam ut molestie arcu, at hendrerit elit. Morbi laoreet enim non pellentesque facilisis. Duis luctus egestas massa sit amet tincidunt. Etiam nec congue purus, vel pellentesque nunc. Curabitur gravida sodales est, eu viverra tellus. Sed pretium, nisl nec tristique tincidunt, enim dui vestibulum felis, eget dapibus lacus lectus sit amet turpis.",
+    "author": {
+      "name": "Tim Smith",
+      "title": "British Dragon Boat Racing Association"
+    },
+    "logos": [
+      "/icons/client-1.svg",
+      "/icons/client-2.svg",
+      "/icons/client-3.svg",
+      "/icons/client-4.svg",
+      "/icons/client-5.svg",
+      "/icons/client-6.svg"
+    ],
+    "link": {
+      "label": "Meet all customers",
+      "href": "#"
+    }
+  },
+  "blog": {
+    "heading": "Caring is the new marketing",
+    "subtitle": "The Nexcent blog is the best place to read about the latest membership insights, trends and more. See who's joining the community, read about how our community are increasing their membership income and lot's more.",
+    "posts": [
+      {
+        "image": "/assets/image 18.png",
+        "title": "Creating Streamlined Safeguarding Processes with OneRen",
+        "linkLabel": "Readmore",
+        "href": "#"
+      },
+      {
+        "image": "/assets/image 19.png",
+        "title": "What are your safeguarding responsibilities and how can you manage them?",
+        "linkLabel": "Readmore",
+        "href": "#"
+      },
+      {
+        "image": "/assets/image 20.png",
+        "title": "Revamping the Membership Model with Triathlon Australia",
+        "linkLabel": "Readmore",
+        "href": "#"
+      }
+    ]
+  },
+  "cta": {
+    "heading": "Pellentesque suscipit fringilla libero eu.",
+    "button": "Get a Demo"
+  },
+  "footer": {
+    "logo": {
+      "src": "/icons/nexcent-mark-white.svg",
+      "alt": "Nexcent",
+      "label": "Nexcent",
+      "href": "/"
+    },
+    "copyright": ["Copyright © 2020 Nexcent ltd.", "All rights reserved"],
+    "socials": [
+      {
+        "name": "Instagram",
+        "icon": "/icons/instagram.svg",
+        "href": "#"
+      },
+      {
+        "name": "Dribbble",
+        "icon": "/icons/dribbble.svg",
+        "href": "#"
+      },
+      {
+        "name": "Twitter",
+        "icon": "/icons/twitter.svg",
+        "href": "#"
+      },
+      {
+        "name": "YouTube",
+        "icon": "/icons/youtube.svg",
+        "href": "#"
+      }
+    ],
+    "company": {
+      "heading": "Company",
+      "links": [
+        { "label": "About us", "href": "#" },
+        { "label": "Blog", "href": "#" },
+        { "label": "Contact us", "href": "#" },
+        { "label": "Pricing", "href": "#" },
+        { "label": "Testimonials", "href": "#" }
+      ]
+    },
+    "support": {
+      "heading": "Support",
+      "links": [
+        { "label": "Help center", "href": "#" },
+        { "label": "Terms of service", "href": "#" },
+        { "label": "Legal", "href": "#" },
+        { "label": "Privacy policy", "href": "#" },
+        { "label": "Status", "href": "#" }
+      ]
+    },
+    "newsletter": {
+      "heading": "Stay up to date",
+      "placeholder": "Your email address",
+      "sendIcon": "/icons/send.svg"
+    }
+  }
+}
